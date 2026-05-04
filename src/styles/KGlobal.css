@@ -1,0 +1,40 @@
+.btn {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: black;
+  color: white;
+}
+
+.btn-danger {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.btn-secondary {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.badge-activo { background: white; color: black; border: 1px solid black; }
+.badge-mora { background: white; color: black; border: 1px solid black; }
+.badge-pagado { background: white; color: black; border: 1px solid black; }
+.badge-pendiente { background: white; color: black; border: 1px solid black; }
+.badge-vencido { background: black; color: white; border: 1px solid black; }
